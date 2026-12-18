@@ -17,28 +17,28 @@
 class Brokkr < Formula
   desc "Delivery engine that drives agent seats through a reviewable phase machine"
   homepage "https://github.com/feedback-loop-ai/brokkr"
-  version "0.19.0" # brokkr-version
+  version "0.20.0" # brokkr-version
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/feedback-loop-ai/brokkr/releases/download/v#{version}/brokkr-macos-arm64.tar.gz"
-      sha256 "337d676692d8799ff7b9ae1eeb7948ef6981ef6d4a0e6e4d797d76351238e251" # brokkr-macos-arm64.tar.gz
+      sha256 "58f9d0647799985f1112c5d0ce67772437e1ea92b98ad9e13365cc420d824837" # brokkr-macos-arm64.tar.gz
     end
     on_intel do
       url "https://github.com/feedback-loop-ai/brokkr/releases/download/v#{version}/brokkr-macos-x86_64.tar.gz"
-      sha256 "43a9ce23de3c1cbe4c9b2549a911e09ee321d84036834876b84af817c97b4a3e" # brokkr-macos-x86_64.tar.gz
+      sha256 "a7c0bab47715153fd44997d4f613177d5e434b8514c375a93083229082105366" # brokkr-macos-x86_64.tar.gz
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/feedback-loop-ai/brokkr/releases/download/v#{version}/brokkr-linux-aarch64.tar.gz"
-      sha256 "38b103c0769f2e49570b75521a6be84befaf06a4dffd798ce6612fb24fa9b04e" # brokkr-linux-aarch64.tar.gz
+      sha256 "b8f511e9c03ea0629623f2bc05acfbe6325d7189708db7a3d945e21bd2ba861b" # brokkr-linux-aarch64.tar.gz
     end
     on_intel do
       url "https://github.com/feedback-loop-ai/brokkr/releases/download/v#{version}/brokkr-linux-x86_64.tar.gz"
-      sha256 "4da2c1a7d35b9ef5dd5f6dba60dde8ed9ec4275f077853bf9513441da610ba44" # brokkr-linux-x86_64.tar.gz
+      sha256 "45eadbac39f56f760322b8d167ebb4b736eff60979b937b67f69cac8874522ee" # brokkr-linux-x86_64.tar.gz
     end
   end
 
